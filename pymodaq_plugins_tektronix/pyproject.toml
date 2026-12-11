@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymodaq_plugins_tektronix"
+version = "0.1.0"
+description = "PyMoDAQ plugin for Keysight E8257D"
+requires-python = ">=3.8"
+dependencies = ["pymodaq>=4.0.0", "pyserial>=3.5"]
+
+[project.entry-points."pymodaq.plugins"]
+keysight = "pymodaq_plugins_tektronix"
+
+[tool.setuptools.packages.find]
+where = ["src"]

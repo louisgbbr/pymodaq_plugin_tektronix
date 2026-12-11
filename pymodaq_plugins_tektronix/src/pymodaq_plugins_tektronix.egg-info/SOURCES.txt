@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/pymodaq_plugins_tektronix/__init__.py
+src/pymodaq_plugins_tektronix.egg-info/PKG-INFO
+src/pymodaq_plugins_tektronix.egg-info/SOURCES.txt
+src/pymodaq_plugins_tektronix.egg-info/dependency_links.txt
+src/pymodaq_plugins_tektronix.egg-info/entry_points.txt
+src/pymodaq_plugins_tektronix.egg-info/requires.txt
+src/pymodaq_plugins_tektronix.egg-info/top_level.txt
+src/pymodaq_plugins_tektronix/daq_move_plugins/__init__.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/__init__.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/plugins_0D/__init__.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/plugins_1D/__init__.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/plugins_1D/daq_1Dviewer_DPO7254.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/plugins_2D/__init__.py
+src/pymodaq_plugins_tektronix/daq_viewer_plugins/plugins_ND/__init__.py
+src/pymodaq_plugins_tektronix/hardware/__init__.py

@@ -1,0 +1,2 @@
+[pymodaq.plugins]
+keysight = pymodaq_plugins_tektronix
